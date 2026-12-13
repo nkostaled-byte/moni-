@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en" class="js-anim">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>MONI — Electronic Music & DJ</title>
+    <meta name="description" content="MONI — Electronic music artist, producer, and DJ." />
+    <meta property="og:title" content="MONI — Electronic Music & DJ" />
+    <meta property="og:description" content="MONI — Electronic music artist, producer, and DJ." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.classList.remove('js-anim');
+        document.documentElement.classList.add('done');
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
